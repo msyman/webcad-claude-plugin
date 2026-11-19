@@ -1,0 +1,16 @@
+{
+  "name": "webcad",
+  "owner": {
+    "name": "WebCAD",
+    "email": "info@webcad.ca",
+    "url": "https://app.webcad.ca"
+  },
+  "description": "WebCAD's plugin: Design mechanical parts and mechanisms in WebCAD from a chat, check that they build, see them, and get STEP files.",
+  "plugins": [
+    {
+      "name": "webcad",
+      "source": "./webcad",
+      "description": "Design mechanical parts and mechanisms in WebCAD from a chat, check that they build, see them, and get STEP files."
+    }
+  ]
+}
