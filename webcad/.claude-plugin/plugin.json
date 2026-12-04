@@ -1,7 +1,7 @@
 {
   "name": "webcad",
   "displayName": "WebCAD",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Design mechanical parts and mechanisms in WebCAD from a chat, check that they build, see them, and get STEP files.",
   "author": {
     "name": "WebCAD",
