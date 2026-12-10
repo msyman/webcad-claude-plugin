@@ -1,8 +1,8 @@
 {
   "name": "webcad",
   "displayName": "WebCAD",
-  "version": "1.0.1",
-  "description": "Design mechanical parts and mechanisms in WebCAD from a chat, check that they build, see them, and get STEP files.",
+  "version": "1.0.2",
+  "description": "Design 3D CAD models of parts and mechanisms from a chat: WebCAD checks that they build, shows them in 3D and gives you STEP files for CAD and machining, or STL files for 3D printing.",
   "author": {
     "name": "WebCAD",
     "email": "info@webcad.ca",
@@ -12,10 +12,14 @@
   "keywords": [
     "cad",
     "3d",
+    "3d model",
+    "3d printing",
     "mechanical",
     "step",
+    "stl",
     "engineering",
-    "design"
+    "design",
+    "parametric"
   ],
   "icon": "./assets/webcad-512.png",
   "documentationUrl": "https://app.webcad.ca/mcp",

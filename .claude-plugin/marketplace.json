@@ -5,12 +5,12 @@
     "email": "info@webcad.ca",
     "url": "https://app.webcad.ca"
   },
-  "description": "WebCAD's plugin: Design mechanical parts and mechanisms in WebCAD from a chat, check that they build, see them, and get STEP files.",
+  "description": "WebCAD's plugin: Design 3D CAD models of parts and mechanisms from a chat: WebCAD checks that they build, shows them in 3D and gives you STEP files for CAD and machining, or STL files for 3D printing.",
   "plugins": [
     {
       "name": "webcad",
       "source": "./webcad",
-      "description": "Design mechanical parts and mechanisms in WebCAD from a chat, check that they build, see them, and get STEP files."
+      "description": "Design 3D CAD models of parts and mechanisms from a chat: WebCAD checks that they build, shows them in 3D and gives you STEP files for CAD and machining, or STL files for 3D printing."
     }
   ]
 }

@@ -4,7 +4,7 @@ Design mechanical parts and simple mechanisms from a conversation. WebCAD is a C
 
 ## What it adds
 
-- **The WebCAD connector** (`https://mcp.webcad.ca/mcp`): tools to look up ArchScript, check a script, build it, capture pictures of it and export a STEP file.
+- **The WebCAD connector** (`https://mcp.webcad.ca/mcp`): tools to look up ArchScript, check a script, build it, capture pictures of it and export a STEP or STL file.
 - **The `build-parts` skill**: the order in which to use those tools (look up, write, check, build, fix, show, deliver) and when a design counts as done.
 
 ## Use it
