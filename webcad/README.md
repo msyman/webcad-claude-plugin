@@ -16,7 +16,7 @@ Every build reports PASS, or FAIL with the problems found, so the assistant fixe
 
 ## Data
 
-The plugin itself runs nothing on your computer and stores nothing. When you use it, your assistant sends the ArchScript it writes and the picture and file requests to WebCAD's server at `mcp.webcad.ca`, signed in as your WebCAD account. WebCAD builds the model and returns the result, pictures and STEP download links. Looking things up, checking scripts, building and pictures use no WebCAD credits; a STEP file uses 1 and each stress or thermal study a build runs uses 2, from your WebCAD account's credits. WebCAD does not keep your scripts after a build. Where the app shows WebCAD's 3D view, the shape of each part you build is kept for 24 hours for that view. STEP files are deleted after 7 days, and their download links expire after 24 hours. Details: [app.webcad.ca/mcp](https://app.webcad.ca/mcp) and the [privacy policy](https://app.webcad.ca/privacy.html).
+The plugin itself runs nothing on your computer and stores nothing. When you use it, your assistant sends the ArchScript it writes and the picture and file requests to WebCAD's server at `mcp.webcad.ca`, signed in as your WebCAD account. WebCAD builds the model and returns the result, pictures and STEP or STL download links. Looking things up and checking scripts use no WebCAD credits; a STEP or STL file uses 1 AI credit and each stress study a build runs uses 5 simulation credits. What your account includes each month: [webcad.ca/pricing](https://www.webcad.ca/pricing). Download links work for 24 hours. What WebCAD keeps, and for how long, is in the [privacy policy](https://app.webcad.ca/privacy.html). More about the connector: [app.webcad.ca/mcp](https://app.webcad.ca/mcp).
 
 ## Support
 

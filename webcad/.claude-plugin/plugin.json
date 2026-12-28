@@ -1,7 +1,7 @@
 {
   "name": "webcad",
   "displayName": "WebCAD",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "Design 3D CAD models of parts and mechanisms from a chat: WebCAD checks that they build, shows them in 3D and gives you STEP files for CAD and machining, or STL files for 3D printing.",
   "author": {
     "name": "WebCAD",
