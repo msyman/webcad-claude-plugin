@@ -16,7 +16,7 @@ Every build reports PASS, or FAIL with the problems found, so the assistant fixe
 
 ## Data
 
-The plugin itself runs nothing on your computer and stores nothing. When you use it, your assistant sends the ArchScript it writes and the picture and file requests to WebCAD's server at `mcp.webcad.ca`, signed in as your WebCAD account. WebCAD builds the model and returns the result, pictures and STEP or STL download links. Looking things up and checking scripts use no WebCAD credits; a STEP or STL file uses 1 AI credit and each stress study a build runs uses 5 simulation credits. What your account includes each month: [webcad.ca/pricing](https://www.webcad.ca/pricing). Download links work for 24 hours. What WebCAD keeps, and for how long, is in the [privacy policy](https://app.webcad.ca/privacy.html). More about the connector: [app.webcad.ca/mcp](https://app.webcad.ca/mcp).
+The plugin itself runs nothing on your computer and stores nothing. When you use it, your assistant sends the ArchScript it writes and the picture and file requests to WebCAD's server at `mcp.webcad.ca`, signed in as your WebCAD account. WebCAD builds the model and returns the result, pictures and STEP or STL download links. Looking things up and checking scripts use no WebCAD credits; a STEP or STL file uses 1 AI credit and each stress study a build runs uses 5 simulation credits. Download links work for 24 hours. What WebCAD keeps, and for how long, is in the [privacy policy](https://app.webcad.ca/privacy.html). More about the connector: [app.webcad.ca/mcp](https://app.webcad.ca/mcp).
 
 ## Support
 
